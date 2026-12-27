@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # File Integrity Checker
 
 A small Python tool that tells you whether files in a folder were changed, deleted or added.
@@ -20,7 +19,3 @@ Changing even one byte gives a different fingerprint.
 
 The manifest is stored in the same folder, so someone who can edit your files can also edit it.
 It catches accidental corruption. To detect deliberate tampering, keep a copy of the manifest elsewhere.
-EOF
-git add README.md
-git commit -m "Document usage and limitations"
-git push
