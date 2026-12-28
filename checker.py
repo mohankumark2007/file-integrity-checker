@@ -55,6 +55,7 @@ def main():
     if not (changed or missing or added):
         print("All files are intact.")
     else:
+        print(f"{len(changed)} changed, {len(missing)} missing, {len(added)} new.")
         sys.exit(1)
 
 
